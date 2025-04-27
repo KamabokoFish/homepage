@@ -23,7 +23,7 @@ const workArray: WorkArrayItemType[] = [
   },
   {
     id: 2,
-    href: 'roullet-app',
+    href: 'omikuji',
     imgSrc: 'roullet-app',
     alt: 'roullet app image',
     title: 'おみくじ2024',
@@ -31,7 +31,7 @@ const workArray: WorkArrayItemType[] = [
   },
   {
     id: 3,
-    href: 'validation-mock',
+    href: 'vali-mock',
     imgSrc: 'validation-mock',
     alt: 'validation mock image',
     title: 'バリデーション・モック',

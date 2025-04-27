@@ -28,7 +28,6 @@ const Bio: React.FC = () => {
             <li>React/Angular/Vue</li>
             <li>Rust/OCaml</li>
             <li>Neovim</li>
-            <li>PremierPro(映像編集)</li>
           </ul>
           <h3 className="font-bold">資格</h3>
           <ul className="pl-4 list-disc">
@@ -43,6 +42,7 @@ const Bio: React.FC = () => {
             <li>ギャラリー巡り</li>
             <li>読書</li>
             <li>お散歩</li>
+            <li>おいしいコーヒー豆探し</li>
           </ul>
         </div>
       </article>

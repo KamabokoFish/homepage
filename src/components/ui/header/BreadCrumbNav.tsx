@@ -80,30 +80,23 @@ const BreadCrumbNav: React.FC = () => {
             </motion.span>
 
             {currentPathArray.map((path: string, index: number) => {
-              // console.log(path, index);
-              if (path) {
-                // 現在いるページのURLに対応する文字列かどうかを判定
-                const isCurrent: boolean = index === currentPathArray.length - 1;
-                const joinedLinkUrl: string = `/${currentPathArray.slice(0, index + 1).join('/')}`;
+              const isCurrent: boolean = index === currentPathArray.length - 1;
+              const joinedLinkUrl: string = `/${currentPathArray.slice(0, index + 1).join('/')}`;
+              //最後ではないURL文字列には、末尾にスラッシュを付与
+              const displayPath = !isCurrent && !path.endsWith('/') ? `${path}/` : path;
 
-                if (!isCurrent && !path.endsWith('/')) {
-                  // 最後ではない文字列(URLのpath)には末尾にスラッシュを付与
-                  path += '/';
-                }
-
-                return (
-                  <motion.span
-                    key={index}
-                    custom={index}
-                    initial="hidden"
-                    animate="visible"
-                    exit="exit"
-                    variants={itemVariants}
-                  >
-                    <Link href={joinedLinkUrl}>{path}</Link>
-                  </motion.span>
-                );
-              }
+              return (
+                <motion.span
+                  key={index}
+                  custom={index}
+                  initial="hidden"
+                  animate="visible"
+                  exit="exit"
+                  variants={itemVariants}
+                >
+                  <Link href={joinedLinkUrl}>{displayPath}</Link>
+                </motion.span>
+              );
             })}
           </AnimatePresence>
         </motion.div>
