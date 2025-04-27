@@ -3,18 +3,12 @@ import LinkCard from './LinkCard';
 import { PiGithubLogoBold } from 'react-icons/pi';
 import { SiZenn } from 'react-icons/si';
 import { TbBrandBluesky } from 'react-icons/tb';
-
-type LinkInfo = {
-  id: number;
-  name: string;
-  url: string;
-  icon: React.ReactNode;
-};
+import { LinkInfoType } from 'types/types';
 
 //各アイコン共通のスタイル
 const iconStyle = 'w-3/5 h-3/5';
 
-const linkInfoArray: LinkInfo[] = [
+const linkInfoArray: LinkInfoType[] = [
   {
     id: 0,
     name: 'Github',

@@ -1,12 +1,11 @@
 import React from 'react';
 import { twMerge } from 'tailwind-merge';
+import { BadgeStylesType } from 'types/types';
 
 type Props = {
   children: string;
   bgColor?: 'red' | 'green' | 'blue' | 'default';
 };
-
-type BadgeStylesType = Record<'red' | 'green' | 'blue' | 'default', string>;
 
 const badgeStyles: BadgeStylesType = {
   red: 'bg-pink-100/90 text-pink-600',
