@@ -14,18 +14,21 @@ const linkInfoArray: LinkInfoType[] = [
     name: 'Github',
     url: 'https://github.com/KamabokoFish',
     icon: <PiGithubLogoBold className={iconStyle} />,
+    isDisabled: false,
   },
   {
     id: 1,
     name: 'Zenn',
     url: 'https://zenn.dev/fukakusa_kadoma',
     icon: <SiZenn className={iconStyle} />,
+    isDisabled: false,
   },
   {
     id: 2,
     name: 'BlueSky',
-    url: 'https://bsky.app/profile/wasabi-sushi.bsky.social',
+    url: '',
     icon: <TbBrandBluesky className={iconStyle} />,
+    isDisabled: true,
   },
 ];
 
@@ -33,7 +36,7 @@ const LinkCards: React.FC = () => {
   return (
     <div className="grid grid-cols-3 gap-4 sm:gap-12 ">
       {linkInfoArray.map((link) => {
-        return <LinkCard key={link.id} href={link.url} icon={link.icon} />;
+        return <LinkCard key={link.id} href={link.url} icon={link.icon} isDisabled={link.isDisabled} />;
       })}
     </div>
   );
