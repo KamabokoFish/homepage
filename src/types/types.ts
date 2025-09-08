@@ -5,6 +5,7 @@ export type LinkInfoType = {
   name: string;
   url: string;
   icon: React.ReactNode;
+  isDisabled:boolean;
 };
 
 // ナビゲーションリンクの配列
