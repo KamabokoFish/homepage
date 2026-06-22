@@ -13,7 +13,7 @@ const ContentsCards: React.FC = () => {
         isExternal={false}
       />
       <ContentCard
-        href="https://sizu.me/kamaboko_sushi"
+        href="https://sizu.me/sushiwasa"
         title="Blog"
         desc="日々のことなど"
         imgUrl="/neko-stamp-white.png"
