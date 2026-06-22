@@ -11,8 +11,8 @@ const ProfileCard: React.FC = () => {
       <div className="flex flex-col  justify-center items-center gap-2">
         <Image className="rounded-full" src={`/profile_icon.jpg`} width={80} height={80} alt="profile icon image" />
         <div className="flex flex-col items-center justify-center">
-          <h2 className="font-medium text-sm">KAMABOKO</h2>
-          <small>かまぼこ</small>
+          <h2 className="font-medium text-sm">WASABI</h2>
+          <small>わさび</small>
         </div>
       </div>
       <div className="flex flex-col justify-center items-start gap-2 text-sm sm:gap-3">

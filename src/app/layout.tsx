@@ -12,21 +12,21 @@ const mplus = M_PLUS_Rounded_1c({
 });
 
 export const metadata: Metadata = {
-  title: 'Kamaboko.tech',
-  description: 'かまぼこの個人サイト🏜️',
-  keywords: ['かまぼこ', 'Kamaboko.tech'],
+  title: 'Wasabi.tech',
+  description: 'わさびの個人サイト🏜️',
+  keywords: ['わさび', 'Wasabi.tech'],
   referrer: 'origin-when-cross-origin',
   openGraph: {
     type: 'website',
-    title: 'Kamaboko.tech',
-    description: 'かまぼこの個人サイト🏜️',
-    siteName: 'Kamaboko.tech',
+    title: 'Wasabi.tech',
+    description: 'わさびの個人サイト🏜️',
+    siteName: 'Wasabi.tech',
     url: 'https://kamaboko.tech',
     locale: 'ja_JP',
   },
   twitter: {
-    title: 'Kamaboko.tech',
-    description: 'かまぼこの個人サイト🏜️',
+    title: 'Wasabi.tech',
+    description: 'わさびの個人サイト🏜️',
   },
   robots: {
     index: false,
